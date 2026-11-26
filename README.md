@@ -1,1 +1,1 @@
-# | > Outdated & no longer maintained
+# | Outdated & no longer maintained
